@@ -516,3 +516,111 @@ body{
 .stars{
     color: #FF8746;
 }
+.newsletter{
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   background-color: #F5F5EF;
+   padding-top: 29px;
+   padding-bottom: 29px;
+   padding-right: 453px;
+   padding-left: 453px;
+   width: ;
+   height: 340px;
+}
+.newsletter h4{
+    font-family: "Poppins", sans-serif;
+    font-size: 34px;
+    font-weight: 400; 
+     line-height: 46px;
+     width: 476px;
+     height: 46px;
+}
+.newsletter p{
+    font-family: "Poppins", sans-serif;
+    font-size: 19px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    width: 437.5px;
+    height: 79px;
+}
+.subcribe-form{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.subcribe-form input{
+    border: none ;
+    box-shadow: #0000001A;
+    border-radius: 500px;
+    width: 300px;
+    height: 55px;
+    padding: 10px 15px;
+}
+.subcribe-form button{
+    border-radius: 100px;
+    width: 200px;
+    height: 55px;
+    background-color: #FF8746;
+    color: #F5F5EF;
+    border: none;
+}
+.footer{
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-right: 66px;
+    padding-left: 66px;
+}
+.footer-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 1308px;
+    height: 188.5px;
+}
+.footer-box h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 26px;
+}
+.footer-box h4{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+}
+.footer-box p{
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+}
+.footer-box ul{
+    list-style: none;
+}
+.footer-box li{
+    margin: 6px;
+}
+.footer-box ul li a{
+    text-decoration: none;
+    color: #535353;
+}
+#rubix-p{
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    width: 239px;
+    height: 108px;
+}
+.socials{
+    display: flex;
+    align-items: center;
+}
+#x{
+    width: 16.7px;
+    height: 18px;
+}
+#linkedin{
+    width: 20px;
+    height: 18.75px;
+}
