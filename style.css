@@ -6,7 +6,8 @@
 }
 body{
     background-color: #F0EFE9;
-
+    width: 100%;
+    
 }
 .nav-items {
   display: flex;
